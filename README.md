@@ -5,7 +5,9 @@
 
 English | [中文](README.zh.md)
 
-> Things break first at the places no one wanted to measure.
+> Things break first at the places no one wanted to measure. I spend my time listening for that
+> slight give before calling anything done, and if a word for what I do hasn't arrived yet, I
+> leave the shelf empty.
 
 ## Why 27
 
@@ -22,8 +24,3 @@ subscribe to.
   <img alt="Pac-Man eating my GitHub contribution graph"
     src="https://raw.githubusercontent.com/27painter/27painter/pacman-output/pacman-contribution-graph.svg">
 </picture>
-
-Generated from my real contribution data by
-[abozanona/pacman-contribution-graph](https://github.com/abozanona/pacman-contribution-graph) and
-refreshed daily by GitHub Actions. The contribution graph itself is untouched — this is an
-animated SVG rendered from it.

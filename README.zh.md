@@ -5,7 +5,7 @@
 
 [English](README.md) | 中文
 
-> 器物总先坏在没人肯细量的地方。
+> 器物总先坏在没人肯细量的地方。我花工夫听那一点细微的松动，没听真切，就不急着落定；至于这叫什么行当，名字没来之前，架子空着也好。
 
 ## 为什么是 27
 
@@ -21,6 +21,3 @@
   <img alt="吃豆人正在吃我的 GitHub 贡献图"
     src="https://raw.githubusercontent.com/27painter/27painter/pacman-output/pacman-contribution-graph.svg">
 </picture>
-
-由 [abozanona/pacman-contribution-graph](https://github.com/abozanona/pacman-contribution-graph)
-根据真实贡献数据生成，GitHub Actions 每日刷新。真实贡献图没有被改动——这只是它的一张动画 SVG。
