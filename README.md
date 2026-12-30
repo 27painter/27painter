@@ -12,7 +12,7 @@ English | [中文](README.zh.md)
 ## Why 27
 
 Twenty-seven strokes, one short of a 1917 pen name. A quiet nod — minus the parts I don't
-subscribe to. The avatar is young Marx from 《领风者》.
+subscribe to.
 
 ## Contribution graph, but it's Pac-Man
 
